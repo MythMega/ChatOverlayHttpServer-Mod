@@ -1,0 +1,18 @@
+{
+  "servercontrol.op.cmd_executed":          "[ServerControl] {0} a exécuté la commande : /{1}",
+  "servercontrol.op.cmd_denied_banned_user": "[ServerControl] {0} a tenté d''exécuter : /{1} (utilisateur banni des commandes)",
+  "servercontrol.op.cmd_denied_banned_cmd":  "[ServerControl] {0} a tenté d''exécuter : /{1} (commande interdite)",
+  "servercontrol.op.cmd_denied_op_required": "[ServerControl] {0} a tenté d''exécuter : /{1} (permission OP requise)",
+  "servercontrol.op.msg_sent":               "[ServerControl] {0} a envoyé un message : {1}",
+  "servercontrol.op.msg_denied_banned_user": "[ServerControl] {0} a tenté d''envoyer un message (utilisateur banni des messages)",
+
+  "servercontrol.cmd.ban_message_user":    "''{0}'' ajouté à bannedMessageUsers.",
+  "servercontrol.cmd.unban_message_user":  "''{0}'' retiré de bannedMessageUsers.",
+  "servercontrol.cmd.ban_command_user":    "''{0}'' ajouté à bannedCommandUsers.",
+  "servercontrol.cmd.unban_command_user":  "''{0}'' retiré de bannedCommandUsers.",
+  "servercontrol.cmd.ban_command":         "Commande ''{0}'' ajoutée à bannedCommands.",
+  "servercontrol.cmd.unban_command":       "Commande ''{0}'' retirée de bannedCommands.",
+  "servercontrol.cmd.stream_server":       "streamServer défini à {0}.",
+  "servercontrol.cmd.debug_mode":          "Mode debug défini à {0}.",
+  "servercontrol.cmd.reload":              "Configuration rechargée avec succès."
+}

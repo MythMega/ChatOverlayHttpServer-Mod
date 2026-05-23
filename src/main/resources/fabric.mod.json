@@ -3,7 +3,7 @@
 	"id": "server-control-mod",
 	"version": "${version}",
 	"name": "Server Control Mod",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "ServerControl – embedded HTTP server, YAML config, multilingual support and in-game permission management.",
 	"authors": [
 		"Me!"
 	],

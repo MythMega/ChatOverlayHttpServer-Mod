@@ -1,0 +1,18 @@
+{
+  "servercontrol.op.cmd_executed":          "[ServerControl] {0} ejecutó el comando: /{1}",
+  "servercontrol.op.cmd_denied_banned_user": "[ServerControl] {0} intentó ejecutar: /{1} (usuario bloqueado de comandos)",
+  "servercontrol.op.cmd_denied_banned_cmd":  "[ServerControl] {0} intentó ejecutar: /{1} (comando prohibido)",
+  "servercontrol.op.cmd_denied_op_required": "[ServerControl] {0} intentó ejecutar: /{1} (se requiere permiso OP)",
+  "servercontrol.op.msg_sent":               "[ServerControl] {0} envió un mensaje: {1}",
+  "servercontrol.op.msg_denied_banned_user": "[ServerControl] {0} intentó enviar un mensaje (usuario bloqueado de mensajes)",
+
+  "servercontrol.cmd.ban_message_user":    "Se añadió ''{0}'' a bannedMessageUsers.",
+  "servercontrol.cmd.unban_message_user":  "Se eliminó ''{0}'' de bannedMessageUsers.",
+  "servercontrol.cmd.ban_command_user":    "Se añadió ''{0}'' a bannedCommandUsers.",
+  "servercontrol.cmd.unban_command_user":  "Se eliminó ''{0}'' de bannedCommandUsers.",
+  "servercontrol.cmd.ban_command":         "Comando ''{0}'' añadido a bannedCommands.",
+  "servercontrol.cmd.unban_command":       "Comando ''{0}'' eliminado de bannedCommands.",
+  "servercontrol.cmd.stream_server":       "streamServer establecido en {0}.",
+  "servercontrol.cmd.debug_mode":          "Modo depuración establecido en {0}.",
+  "servercontrol.cmd.reload":              "Configuración recargada correctamente."
+}
